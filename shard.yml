@@ -1,0 +1,10 @@
+name: ara5674
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Child Safety at Home Curator — child safety at home curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5674, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5674:
+    main: src/main.cr
