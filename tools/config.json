@@ -1,0 +1,33 @@
+{
+ "n": 5674,
+ "name": "Child Safety at Home Curator",
+ "function": "child safety at home curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#70d6ff",
+ "layout": "road",
+ "port": 56740,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (child safety checks at home)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\"/><path d=\"M28 102 q0-34 32-34 q32 0 32 34 M44 88 h32\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
